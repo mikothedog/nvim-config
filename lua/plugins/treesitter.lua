@@ -15,6 +15,7 @@ return {
 			"markdown_inline",
 			"query",
 			"vim",
+			"yaml",
 			"vimdoc",
 			"go",
 		},

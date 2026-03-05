@@ -9,7 +9,7 @@
 -- 		providers = {
 -- 			ollama = {
 -- 				endpoint = "http://127.0.0.1:11434",
--- 				model = "qwen2.5-coder:3b",
+-- 				model = "kimi-k2.5:cloud",
 -- 				extra_request_body = {
 -- 					options = {
 -- 						num_ctx = 4096,
@@ -111,7 +111,7 @@
 -- 		},
 -- 		{
 -- 			-- Make sure to set this up properly if you have lazy=true
--- 			'MeanderingProgrammer/render-markdown.nvim',
+-- 			"MeanderingProgrammer/render-markdown.nvim",
 -- 			opts = {
 -- 				file_types = { "markdown", "Avante" },
 -- 			},
@@ -119,3 +119,5 @@
 -- 		},
 -- 	},
 -- }
+
+return {}
