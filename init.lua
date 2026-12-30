@@ -1,4 +1,7 @@
-require("config.options")
-require("config.autocmds")
-require("config.keymaps")
-require("config.lazy")
+require("options")
+require("autocmds")
+require("keymaps")
+
+vim.cmd.colorscheme("retrobox")
+require("plugins")
+require("lsp")
