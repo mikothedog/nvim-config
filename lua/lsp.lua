@@ -82,5 +82,5 @@ vim.api.nvim_create_autocmd("LspDetach", {
 
 require("mason").setup()
 require("mason-lspconfig").setup({
-	ensure_installed = { "cssls", "gopls", "lua_ls", "stylua", "ts_ls" },
+	ensure_installed = { "cssls", "gopls", "html", "jsonls", "lua_ls", "marksman", "stylua", "ts_ls" },
 })
